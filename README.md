@@ -70,11 +70,13 @@ If this repository is useful for your research and you use it, please cite.
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@article{khanam2024riemannian,
-  author    = {Tahmina Khanam, Hamid Laga, Mohammed Bennamoun, Guanjin Wang, Ferdous Sohel, Farid Boussaid, Guan Wang, Anuj Srivastava},
-  title     = {A Riemannian Approach for Spatiotemporal Analysis and Generation of 4D Tree-shaped Structures},
-  journal   = {ECCV},
-  year      = {2024},
+    <pre><code>@inproceedings{khanam2024riemannian,
+  title={A Riemannian Approach for Spatiotemporal Analysis and Generation of 4D Tree-shaped Structures},
+  author={Khanam, Tahmina and Laga, Hamid and Bennamoun, Mohammed and Wang, Guanjin and Sohel, Ferdous and Boussaid, Farid and Wang, Guan and Srivastava, Anuj},
+  booktitle={European Conference on Computer Vision},
+  pages={326--341},
+  year={2024},
+  organization={Springer}
 }</code></pre>
   </div>
 </section>
